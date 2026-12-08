@@ -1,4 +1,4 @@
-Giro delle 07/12/2026 16:01: 7 misure salvate su 12 centraline
+Giro delle 08/12/2026 17:31: 7 misure salvate su 12 centraline
 - wm-riccione151: nessun dato (offline?)
 - irbim-fano: errore URLError
 - irbim-senigallia: errore URLError
