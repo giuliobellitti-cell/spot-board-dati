@@ -1,5 +1,5 @@
-Giro delle 20/12/2026 20:56: 7 misure salvate su 12 centraline
-- wm-riccione151: errore TimeoutError
+Giro delle 21/12/2026 12:40: 7 misure salvate su 12 centraline
+- wm-riccione151: nessun dato (offline?)
 - irbim-fano: errore URLError
 - irbim-senigallia: errore URLError
 - irbim-portonovo: errore URLError
